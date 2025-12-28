@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hire an Information Security Consultant</title>
+    <meta name="description"
+        content="Contact an independent Information Security Consultant to discuss vulnerability assessment, penetration testing, scope definition, and engagement details.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--color-text-primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition-base);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 3px rgba(0, 86, 210, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-name">Aditya Giri</span>
+                <span class="logo-title">Information Security Consultant</span>
+            </a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="methodology.html" class="nav-link">Methodology</a></li>
+                <li><a href="sample-reports.html" class="nav-link">Sample Reports</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active" style="color: var(--color-accent);">Hire Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="container" style="max-width: 1000px;">
+            <h1 class="section-title text-center" style="margin-bottom: 3rem;">Contact / Hire Me</h1>
+
+            <div class="grid-2">
+
+                <!-- Contact Info -->
+                <div style="padding-right: 2rem;">
+                    <h3 style="margin-bottom: 1.5rem;">Let's discuss your security needs</h3>
+                    <p style="color: var(--color-text-secondary); margin-bottom: 2rem;">
+                        If you would like to discuss a security assessment, scope requirements, or engagement models,
+                        feel free to reach out. I handle all engagements independently and with strict confidentiality.
+                    </p>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4
+                            style="margin-bottom: 0.5rem; font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-light);">
+                            Email</h4>
+                        <a href="mailto:aditya.giri.consult@gmail.com"
+                            style="color: var(--color-accent); font-weight: 500; font-size: 1.1rem;">aditya.giri.consult@gmail.com</a>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4
+                            style="margin-bottom: 0.5rem; font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-light);">
+                            LinkedIn</h4>
+                        <a href="https://linkedin.com/in/aditya2giri" target="_blank"
+                            style="color: var(--color-accent); font-weight: 500; font-size: 1.1rem;">linkedin.com/in/aditya2giri
+                            <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a>
+                    </div>
+
+                    <div class="card" style="background: #F0F9FF; border: none;">
+                        <p style="font-size: 0.9rem; color: var(--color-accent);">
+                            <i class="fas fa-info-circle" style="margin-right: 5px;"></i>
+                            <strong>Response Time:</strong> I typically respond to inquiries within 24 hours.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div
+                    style="background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow-sm); border: 1px solid var(--color-border);">
+                    <p
+                        style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--color-border);">
+                        <i class="fas fa-shield-alt" style="margin-right: 5px; color: var(--color-success);"></i>
+                        All assessments are conducted only after formal scope confirmation and written authorization.
+                    </p>
+                    <form id="contact-form" action="https://formspree.io/f/xdaodble" method="POST">
+                        <div class="form-group">
+                            <label class="form-label">Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" name="email" class="form-control" placeholder="name@company.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Assessment Type</label>
+                            <select name="assessment_type" class="form-control">
+                                <option>Web Application VAPT</option>
+                                <option>API Security Testing</option>
+                                <option>Mobile App Security</option>
+                                <option>Cloud Security Assessment</option>
+                                <option>Network/Infra Assessment</option>
+                                <option>Other / General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea name="message" class="form-control" rows="4"
+                                placeholder="Briefly describe your requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        <p id="form-status" style="margin-top: 10px; display: none;"></p>
+                    </form>
+
+                    <script>
+                        const form = document.getElementById('contact-form');
+                        const status = document.getElementById('form-status');
+
+                        form.addEventListener('submit', async (event) => {
+                            event.preventDefault();
+                            const data = new FormData(event.target);
+
+                            status.style.display = 'block';
+                            status.style.color = 'var(--color-text-secondary)';
+                            status.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+                            try {
+                                const response = await fetch(event.target.action, {
+                                    method: form.method,
+                                    body: data,
+                                    headers: {
+                                        'Accept': 'application/json'
+                                    }
+                                });
+
+                                if (response.ok) {
+                                    window.location.href = "thank-you.html";
+                                } else {
+                                    const json = await response.json();
+                                    status.style.color = '#EA4335';
+                                    if (Object.hasOwn(json, 'errors')) {
+                                        status.innerHTML = json.errors.map(error => error["message"]).join(", ");
+                                    } else {
+                                        status.innerHTML = "Oops! There was a problem submitting your form.";
+                                    }
+                                }
+                            } catch (error) {
+                                status.style.color = '#EA4335';
+                                status.innerHTML = "Oops! There was a problem submitting your form.";
+                            }
+                        });
+                    </script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">
+                <span class="logo-name">Aditya Giri</span>
+                <span class="logo-title">Information Security Consultant</span>
+            </div>
+            <div class="copyright">
+                © Aditya Giri. All rights reserved.<br>
+                This website is intended for professional security consulting purposes only.<br>
+                <span style="font-size: 0.8rem; opacity: 0.8;">Independent security consulting services. No affiliation
+                    with client employers. Engagements accepted on a case-by-case basis.</span>
+            </div>
+            <div class="socials">
+                <a href="https://linkedin.com/in/aditya2giri" target="_blank" style="font-size: 1.5rem;"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

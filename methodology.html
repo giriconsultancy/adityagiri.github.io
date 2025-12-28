@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Assessment Methodology | Structured & Authorization-Driven</title>
+    <meta name="description"
+        content="A structured, authorization-first security testing methodology covering scope definition, reconnaissance, testing, risk assessment, and remediation guidance.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .timeline-item {
+            display: flex;
+            gap: 2rem;
+            padding-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-item:not(:last-child)::before {
+            content: '';
+            position: absolute;
+            left: 24px;
+            top: 50px;
+            bottom: 0;
+            width: 2px;
+            background-color: var(--color-border);
+        }
+
+        .timeline-number {
+            flex-shrink: 0;
+            width: 50px;
+            height: 50px;
+            background-color: var(--color-accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.25rem;
+            z-index: 1;
+        }
+
+        .timeline-content {
+            padding-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-name">Aditya Giri</span>
+                <span class="logo-title">Information Security Consultant</span>
+            </a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="methodology.html" class="nav-link active"
+                        style="color: var(--color-accent);">Methodology</a></li>
+                <li><a href="sample-reports.html" class="nav-link">Sample Reports</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="btn btn-primary">Hire Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="section" style="padding-bottom: 2rem; background: white;">
+        <div class="container text-center">
+            <h1 class="section-title" style="margin-bottom: 2rem;">My Working Methodology</h1>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--color-text-secondary); margin-bottom: 1rem;">
+                Every engagement follows a clear, phased methodology designed to ensure safety, transparency, and
+                meaningful security outcomes.
+            </p>
+            <p style="font-weight: 500; color: var(--color-accent);">
+                Every engagement follows a controlled, authorization-first methodology designed to minimize risk and
+                maximize clarity.
+            </p>
+        </div>
+    </header>
+
+    <!-- Timeline Section -->
+    <section class="section">
+        <div class="container" style="max-width: 800px;">
+            <div class="timeline">
+
+                <!-- Phase 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-number"><i class="fas fa-file-signature"></i></div>
+                    <div class="timeline-content">
+                        <h3>1. Scope Definition & Authorization</h3>
+                        <p style="margin-bottom: 1rem; color: var(--color-text-secondary);">
+                            Before any testing begins, I ensure full clarity and written approval. This eliminates
+                            ambiguity and ensures safety.
+                        </p>
+                        <ul class="gap-1 flex-col flex" style="color: var(--color-text-secondary);">
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Identifying
+                                in-scope assets</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Defining exclusions
+                                (No-Go zones)</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Confirming testing
+                                depth</li>
+                            <li><i class="fas fa-lock text-accent" style="font-size: 0.8rem;"></i> <strong
+                                    style="color: var(--color-text-primary); border-bottom: 2px solid var(--color-accent);">Obtaining
+                                    written authorization</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-number"><i class="fas fa-binoculars"></i></div>
+                    <div class="timeline-content">
+                        <h3>2. Discovery & Reconnaissance</h3>
+                        <p style="margin-bottom: 1rem; color: var(--color-text-secondary);">
+                            I analyze the attack surface before active exploitation to understand the architecture and
+                            potential entry points.
+                        </p>
+                        <ul class="gap-1 flex-col flex" style="color: var(--color-text-secondary);">
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Attack surface
+                                mapping</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Technology stack
+                                identification</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Endpoint and
+                                exposure analysis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-number"><i class="fas fa-laptop-code"></i></div>
+                    <div class="timeline-content">
+                        <h3>3. Testing & Validation</h3>
+                        <p style="margin-bottom: 1rem; color: var(--color-text-secondary);">
+                            A mix of manual techniques and assisted tools. Automated findings are manually validated.
+                        </p>
+                        <ul class="gap-1 flex-col flex" style="color: var(--color-text-secondary);">
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> OWASP-aligned
+                                manual testing</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Business logic
+                                abuse testing</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> False-positive
+                                elimination</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Safe exploitation
+                                analysis (PoC)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-number"><i class="fas fa-exclamation-triangle"></i></div>
+                    <div class="timeline-content">
+                        <h3>4. Risk Assessment</h3>
+                        <p style="margin-bottom: 1rem; color: var(--color-text-secondary);">
+                            Findings are prioritized not just by CVSS score, but by real-world business impact and
+                            likelihood.
+                        </p>
+                        <ul class="gap-1 flex-col flex" style="color: var(--color-text-secondary);">
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Likelihood × Impact
+                                evaluation</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Business process
+                                impact mapping</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Data sensitivity
+                                analysis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-number"><i class="fas fa-file-signature"></i></div>
+                    <div class="timeline-content">
+                        <h3>5. Reporting & Remediation</h3>
+                        <p style="margin-bottom: 1rem; color: var(--color-text-secondary);">
+                            Delivery of clear, actionable reports for both executive and technical audiences, plus
+                            support for retesting.
+                        </p>
+                        <ul class="gap-1 flex-col flex" style="color: var(--color-text-secondary);">
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Executive Summary
+                                (Business Risk)</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Detailed Technical
+                                Findings & POCs</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Remediation
+                                Guidance</li>
+                            <li><i class="fas fa-check text-success" style="font-size: 0.8rem;"></i> Retest support to
+                                verify fixes</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">
+                <span class="logo-name">Aditya Giri</span>
+                <span class="logo-title">Information Security Consultant</span>
+            </div>
+            <div class="copyright">
+                © Aditya Giri. All rights reserved.<br>
+                This website is intended for professional security consulting purposes only.<br>
+                <span style="font-size: 0.8rem; opacity: 0.8;">Independent security consulting services. No affiliation
+                    with client employers. Engagements accepted on a case-by-case basis.</span>
+            </div>
+            <div class="socials">
+                <a href="https://linkedin.com/in/aditya2giri" target="_blank" style="font-size: 1.5rem;"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
